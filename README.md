@@ -1,25 +1,36 @@
-# MateHub for macOS
+# MateHub · macOS & Windows
 
-[MateHub 官网](https://matehub.dev/) · [下载最新版 / Download for Mac](https://github.com/jinhefeng/MateHub-Releases/releases/latest/download/MateHub-macOS-arm64.zip) · [版本说明 / Release notes](https://github.com/jinhefeng/MateHub-Releases/releases/latest) · [全部版本 / All releases](https://github.com/jinhefeng/MateHub-Releases/releases)
+[官网 / Website](https://matehub.dev/) · [官网版本更新 / Official update list](https://matehub.dev/releases/) · [图文新手教程与版本说明 / Guides and release notes](docs/README.md) · [最新版 / Latest release](https://github.com/jinhefeng/MateHub-Releases/releases/latest) · [全部版本 / All releases](https://github.com/jinhefeng/MateHub-Releases/releases)
 
-MateHub 是一款支持人与 AI 助手协作的 Mac 桌面应用。这个仓库仅用于分发安装包和版本说明。
+MateHub 是把你、你的 Mate 和自己创建的 AI 助手连接起来的桌面协作应用。这个公开仓库仅用于分发经过验收的安装包、公开图文教程和版本说明，不提供私有业务源码或 Server 安装包。
 
-## 下载与安装
+MateHub connects people, their personal Mate, and AI agents in a collaborative desktop workspace. This public repository distributes verified desktop packages, illustrated guides and release notes only. It does not distribute private source code or Server packages.
 
-1. [下载最新版 ZIP](https://github.com/jinhefeng/MateHub-Releases/releases/latest/download/MateHub-macOS-arm64.zip)，适用于搭载 Apple 芯片、运行 macOS 13 或更高版本的 Mac。
-2. 在[版本说明](https://github.com/jinhefeng/MateHub-Releases/releases/latest)查看签名和公证状态。macOS 可能会阻止打开未经 Apple 公证的版本。
-3. 解压 ZIP，将 `MateHub.app` 拖到「应用程序」。
+## 下载 / Download
 
-要校验文件，请在下载目录运行 `shasum -a 256 MateHub-macOS-arm64.zip`，将输出的哈希值与同一版本的 `SHA256SUMS` 中的哈希值对比。0.26.40 的清单使用原文件名 `MateHub-0.26.40-96-macOS-arm64.zip`，两个 ZIP 的内容相同。
+| 平台 / Platform | 安装包 / Installer | 校验 / Checksum |
+| --- | --- | --- |
+| Mac Apple silicon · macOS 13+ | [macOS arm64 ZIP](https://github.com/jinhefeng/MateHub-Releases/releases/latest/download/MateHub-macOS-arm64.zip) | [SHA256SUMS](https://github.com/jinhefeng/MateHub-Releases/releases/latest/download/SHA256SUMS) |
+| Windows 10/11 x64 | [Windows x64 ZIP](https://github.com/jinhefeng/MateHub-Releases/releases/latest/download/MateHub-Windows-x64.zip) | [SHA256SUMS-Windows](https://github.com/jinhefeng/MateHub-Releases/releases/latest/download/SHA256SUMS-Windows) |
 
-GitHub 自动生成的 **Source code** 压缩包只含仓库说明。
+## 如何安装
 
-## Download and install
+1. 使用上述链接下载适合电脑的平台安装包，并核对同版 SHA-256。Mac 可运行 `shasum -a 256 MateHub-macOS-arm64.zip`，Windows PowerShell 可运行 `Get-FileHash MateHub-Windows-x64.zip -Algorithm SHA256`。
+2. Mac：完整解压，将 MateHub.app 拖到「应用程序」。
+3. Windows：完整解压目录，双击 MateHub.exe；不要单独取出 EXE。
+4. 查看[最新版发布说明](https://github.com/jinhefeng/MateHub-Releases/releases/latest)中的签名、公证、系统要求和已知限制。不要关闭系统安全保护。
 
-1. [Download the latest ZIP](https://github.com/jinhefeng/MateHub-Releases/releases/latest/download/MateHub-macOS-arm64.zip) for a Mac with Apple silicon running macOS 13 or later.
-2. Check the [release notes](https://github.com/jinhefeng/MateHub-Releases/releases/latest) for signing and notarization details. macOS may block builds that Apple has not notarized.
-3. Unzip the file and drag `MateHub.app` to Applications.
+## Installation
 
-To verify the download, run `shasum -a 256 MateHub-macOS-arm64.zip` in the download folder. Compare the hash with the one in `SHA256SUMS` for the same release. For 0.26.40 the checksum lists the original filename, `MateHub-0.26.40-96-macOS-arm64.zip`. Both ZIP files are identical.
+1. Download the right installer and verify the matching SHA-256. On macOS run `shasum -a 256 MateHub-macOS-arm64.zip`; on Windows PowerShell run `Get-FileHash MateHub-Windows-x64.zip -Algorithm SHA256`.
+2. Mac: fully extract the ZIP, drag MateHub.app into Applications.
+3. Windows: fully extract the directory and double-click MateHub.exe; keep its surrounding files.
+4. Check the latest release notes for signing, notarization, system requirements and known limitations. Do not turn off system security.
 
-GitHub’s **Source code** archives contain only this README.
+## 新手教程与历史版本 / Guides and historical releases
+
+打开[图文教程和版本说明索引](docs/README.md)，选择对应版本，按实际界面一步一步操作。旧版本资料及图像保留。当前官网教程入口：[matehub.dev/guide/](https://matehub.dev/guide/)。
+
+Open the [illustrated documentation index](docs/README.md), select your version and follow the step-by-step instructions. Historical documentation and screenshots are preserved.
+
+GitHub 自动生成的 **Source code** ZIP 仅包含公开说明、教程及配图（历史版本可能仅含 README），不含私有业务源码。 GitHub's **Source code** archives contain public documentation and screenshots only (older releases may contain only the README).
