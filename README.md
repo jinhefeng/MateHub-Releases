@@ -11,21 +11,21 @@ MateHub connects people, their personal Mate, and AI agents in a collaborative d
 | 平台 / Platform | 安装包 / Installer | 校验 / Checksum |
 | --- | --- | --- |
 | Mac Apple silicon · macOS 13+ | [macOS arm64 ZIP](https://github.com/jinhefeng/MateHub-Releases/releases/latest/download/MateHub-macOS-arm64.zip) | [SHA256SUMS](https://github.com/jinhefeng/MateHub-Releases/releases/latest/download/SHA256SUMS) |
-| Windows 10/11 x64 | [Windows x64 ZIP](https://github.com/jinhefeng/MateHub-Releases/releases/latest/download/MateHub-Windows-x64.zip) | [SHA256SUMS-Windows](https://github.com/jinhefeng/MateHub-Releases/releases/latest/download/SHA256SUMS-Windows) |
+| Windows 10/11 x64 · [v1.4.0](https://github.com/jinhefeng/MateHub-Releases/releases/tag/v1.4.0) | [Windows x64 ZIP](https://github.com/jinhefeng/MateHub-Releases/releases/download/v1.4.0/MateHub-Windows-x64.zip) | [SHA256SUMS-Windows](https://github.com/jinhefeng/MateHub-Releases/releases/download/v1.4.0/SHA256SUMS-Windows) |
 
 ## 如何安装
 
 1. 使用上述链接下载适合电脑的平台安装包，并核对同版 SHA-256。Mac 可运行 `shasum -a 256 MateHub-macOS-arm64.zip`，Windows PowerShell 可运行 `Get-FileHash MateHub-Windows-x64.zip -Algorithm SHA256`。
 2. Mac：完整解压，将 MateHub.app 拖到「应用程序」。
 3. Windows：完整解压目录，双击 MateHub.exe；不要单独取出 EXE。
-4. 查看[最新版发布说明](https://github.com/jinhefeng/MateHub-Releases/releases/latest)中的签名、公证、系统要求和已知限制。不要关闭系统安全保护。
+4. Windows 请查看上表中的 v1.4.0。Mac 请查看[最新版发布说明](https://github.com/jinhefeng/MateHub-Releases/releases/latest)中的签名、公证、系统要求和已知限制。不要关闭系统安全保护。
 
 ## Installation
 
 1. Download the right installer and verify the matching SHA-256. On macOS run `shasum -a 256 MateHub-macOS-arm64.zip`; on Windows PowerShell run `Get-FileHash MateHub-Windows-x64.zip -Algorithm SHA256`.
 2. Mac: fully extract the ZIP, drag MateHub.app into Applications.
 3. Windows: fully extract the directory and double-click MateHub.exe; keep its surrounding files.
-4. Check the latest release notes for signing, notarization, system requirements and known limitations. Do not turn off system security.
+4. See v1.4.0 above for Windows or the latest release notes for Mac. Check signing, notarization, system requirements and known limitations. Do not turn off system security.
 
 ## 新手教程与历史版本 / Guides and historical releases
 
