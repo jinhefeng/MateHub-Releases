@@ -10,7 +10,7 @@ MateHub connects people, their personal Mate, and AI agents in a collaborative d
 
 | 平台 / Platform | 安装包 / Installer | 校验 / Checksum |
 | --- | --- | --- |
-| Mac Apple silicon · macOS 13+ | [macOS arm64 ZIP](https://github.com/jinhefeng/MateHub-Releases/releases/latest/download/MateHub-macOS-arm64.zip) | [SHA256SUMS](https://github.com/jinhefeng/MateHub-Releases/releases/latest/download/SHA256SUMS) |
+| Mac Apple silicon · macOS 13+ · v1.6.0 | [macOS arm64 ZIP](https://github.com/jinhefeng/MateHub-Releases/releases/download/v1.6.0/MateHub-macOS-arm64.zip) | [SHA256SUMS](https://github.com/jinhefeng/MateHub-Releases/releases/download/v1.6.0/SHA256SUMS) |
 | Windows 10/11 x64 · [v1.4.0](https://github.com/jinhefeng/MateHub-Releases/releases/tag/v1.4.0) | [Windows x64 ZIP](https://github.com/jinhefeng/MateHub-Releases/releases/download/v1.4.0/MateHub-Windows-x64.zip) | [SHA256SUMS-Windows](https://github.com/jinhefeng/MateHub-Releases/releases/download/v1.4.0/SHA256SUMS-Windows) |
 
 ## 如何安装
